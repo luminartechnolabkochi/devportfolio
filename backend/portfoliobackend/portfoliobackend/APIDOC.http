@@ -1,0 +1,25 @@
+# about
+###
+GET http://127.0.0.1:8000/about/
+Accept: application/json
+
+# education
+###
+GET http://127.0.0.1:8000/education/
+Accept: application/json
+
+#projects
+###
+GET http://127.0.0.1:8000/projects/
+Accept: application/json
+
+#skills
+###
+GET http://127.0.0.1:8000/skills/
+Accept: application/json
+
+#certifications
+###
+GET http://127.0.0.1:8000/certifications/
+Accept: application/json
+
